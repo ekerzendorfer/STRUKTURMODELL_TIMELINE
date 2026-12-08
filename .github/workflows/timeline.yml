@@ -1,0 +1,15 @@
+name: Timeline regression
+on:
+  push:
+    branches: [main, v0.1-timeline]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/timeline.test.cjs
+      - run: npm install --no-save --ignore-scripts playwright-core
+      - run: node tests/browser.test.cjs
