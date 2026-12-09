@@ -1,7 +1,7 @@
 name: Timeline regression
 on:
   push:
-    branches: [main, v0.1-timeline]
+    branches: [main, v0.1-timeline, v0.2-historische-bilder]
   workflow_dispatch:
 permissions:
   contents: read

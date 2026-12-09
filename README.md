@@ -16,3 +16,7 @@ Historische Auswahl, nicht vollständige Chronik. Keine Behauptung, experimentel
 
 ## Abnahme
 Siehe docs/ABNAHME_V0.1.md. Keine Änderungen anderer CHEMIE-mit-KI-Repositories. GitHub Pages nach Autorenfreigabe einrichten; main enthält nur Initialisierung.
+
+## V0.2 – historische Quellen und Layout (09.12.2026)
+
+14 Stationen, Hell/Dunkel-Umschaltung mit lokaler Einstellung, Titelumbruch, korrigierte AlphaFold-2-Grafik, historische Bildquellen, freier Kryo-EM-Volltext, CASP-Ersatzlinks, Ausblick 2026+. Bei 1951, 1950er und 1960er optional lokale Bilddateien anzeigen und drehen. Keine Bilder aus Nobelvorträgen oder dem MRC-Archiv werden ohne geklärte Nutzungsrechte ins öffentliche Repository kopiert. Die Bildquellen sind direkt verlinkt; lokale Vorschau nutzt nur temporäre Objekt-URLs. Bei Myoglobin eine platzsparende verlinkte Bildserie. V0.1 bleibt erhalten, main unverändert. Siehe docs/ABNAHME_V0.2.md.
